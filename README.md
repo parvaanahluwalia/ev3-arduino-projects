@@ -4,10 +4,10 @@ Four small robotics projects: three LEGO EV3 robots in Python, and a piano on an
 
 | Project | Hardware | What it does |
 |---|---|---|
-| [Touch-control robot](touch_control_robot/) | LEGO EV3 | Drives by remote control and carries bottles along a set route |
-| [Ultrasonic explorer](ultrasonic_explorer/) | LEGO EV3 | Drives by itself and turns away from obstacles |
-| [Waiter robot](waiter_robot/) | LEGO EV3 | Drives up to an object, moves its grabber and backs away |
-| [Six-key piano](six_key_piano/) | Arduino Uno R4 | Plays six notes using touch sensors as keys |
+| [Touch-control robot](touch_control_robot.py) | LEGO EV3 | Drives by remote control and carries bottles along a set route |
+| [Ultrasonic explorer](ultrasonic_explorer.py) | LEGO EV3 | Drives by itself and turns away from obstacles |
+| [Waiter robot](waiter_robot.py) | LEGO EV3 | Drives up to an object, moves its grabber and backs away |
+| [Six-key piano](six_key_piano.ino) | Arduino Uno R4 | Plays six notes using touch sensors as keys |
 
 ## Touch-control robot
 
@@ -56,7 +56,7 @@ Each touch sensor plays one note: C, D, E, F, G or A, starting from middle C.
 
 **EV3 robots:** these need an EV3 brick running [ev3dev](https://www.ev3dev.org/) with the `ev3dev2` Python library. Copy the `.py` file to the brick, make it executable with `chmod +x`, and start it from the brick's file browser.
 
-**Piano:** open `six_key_piano.ino` in the Arduino IDE, choose your Uno R4 board and upload.
+**Piano:** open `six_key_piano.ino` in the Arduino IDE. If it offers to put the file in its own folder, click OK. Then choose your Uno R4 board and upload.
 
 ## Testing
 
